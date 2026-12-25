@@ -178,9 +178,14 @@ Many of the games in this list were collected from GitHub projects, individuals,
 | [Carmageddon](https://github.com/dethrace-labs/dethrace)                                                          | PC                |           |
 | [Deus Ex: Human Revolution - Director's Cut](https://github.com/rrika/cdcEngineDXHR)                              | PC                |           |
 | [Diablo II: Lord of Destruction](https://github.com/jaenster/redivivus)                                           | PC                |           |
+| [Fallout 3](https://github.com/momusdigital/f3_decomp)                                                            | PC                |           |
+| [Fallout 4](https://github.com/momusdigital/f4_decomp)                                                            | PC                |           |
+| [Fallout: New Vegas](https://github.com/momusdigital/fnv_decomp)                                                  | PC                |           |
 | [Lego Island](https://github.com/isledecomp/isle)                                                                 | PC                | ✅         |
 | [Sonic Mania](https://github.com/Rubberduckycooly/Sonic-Mania-Decompilation)                                      | PC                |           |
 | [Spider-Man (Neversoft)](https://github.com/krystalgamer/spidey-decomp)                                           | PC                |           |
+| [Spore](https://github.com/NoahBPeterson/spore-decomp)                                                            | PC                |           |
+| [The Elder Scrolls V: Skyrim Special Edition](https://github.com/Mudcrab-Team/skyrim_decomp)                      | PC                |           |
 | [Castlevania: Symphony of the Night](https://github.com/Xeeynamo/sotn-decomp)                                     | PS1               |           |
 | [Crash Bandicoot](https://github.com/wurlyfox/c1)                                                                 | PS1               |           |
 | [Crash Bandicoot 2: Cortex Strikes Back](https://github.com/ughman/c2c)                                           | PS1               |           |
